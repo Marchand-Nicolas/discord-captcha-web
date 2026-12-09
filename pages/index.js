@@ -111,12 +111,15 @@ export default function Home() {
       </a>
       <section id="informations" className={styles.main}>
         <div className={styles.grid}>
-          <Link href="/dashboard">
-            <div className={styles.card}>
-              <h2>Dashboard &rarr;</h2>
-              <p>Setup the bot</p>
-            </div>
-          </Link>
+          <a
+            href={config.invite}
+            target="_blank"
+            rel="noreferrer"
+            className={styles.card}
+          >
+            <h2>Add the bot &rarr;</h2>
+            <p>Invite it to your server and set it up in one slash command</p>
+          </a>
           <Link href="/docs">
             <div className={styles.card}>
               <h2>Documentation &rarr;</h2>
